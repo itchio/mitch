@@ -8,10 +8,10 @@ require (
 	github.com/gorilla/mux v1.8.1
 	github.com/itchio/arkive v0.0.0-20260428180635-32e8e9c72151
 	github.com/itchio/headway v0.0.0-20251229214354-da882c8b5dd4
-	github.com/itchio/lake v0.0.0-20260609175358-7830e8bc546a
+	github.com/itchio/lake v0.0.0-20261122050844-c3a57f1b367d
 	github.com/itchio/randsource v0.0.0-20260216215536-1b48147d46e5
-	github.com/itchio/savior v0.0.0-20260128212141-556ab9757054
-	github.com/itchio/wharf v0.0.0-20260509025649-e95738701284
+	github.com/itchio/savior v0.0.0-20261014002740-9a7f4832f631
+	github.com/itchio/wharf v0.0.0-20261122054954-eb60b0097874
 	github.com/stretchr/testify v1.11.1
 )
 
@@ -20,7 +20,6 @@ require (
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/detailyang/go-fallocate v0.0.0-20180908115635-432fa640bd2e // indirect
-	github.com/efarrer/iothrottler v0.0.3 // indirect
 	github.com/felixge/httpsnoop v1.1.0 // indirect
 	github.com/getlantern/context v0.0.0-20220418194847-3d5e7a086201 // indirect
 	github.com/getlantern/errors v1.0.4 // indirect
@@ -36,7 +35,7 @@ require (
 	github.com/go-stack/stack v1.8.1 // indirect
 	github.com/gogs/chardet v0.0.0-20211120154057-b7413eaefb8f // indirect
 	github.com/golang/protobuf v1.5.4 // indirect
-	github.com/itchio/httpkit v0.0.0-20260213231528-25109ada88c9 // indirect
+	github.com/itchio/httpkit v0.0.0-20261014203241-1452ce76013a // indirect
 	github.com/itchio/kompress v0.0.0-20200301155538-5c2eecce9e51 // indirect
 	github.com/itchio/ox v0.0.0-20260212201121-1e6be0bfd382 // indirect
 	github.com/itchio/screw v0.0.0-20260221011136-e674b460b040 // indirect
@@ -53,6 +52,6 @@ require (
 	golang.org/x/net v0.57.0 // indirect
 	golang.org/x/sys v0.47.0 // indirect
 	golang.org/x/text v0.40.0 // indirect
-	google.golang.org/protobuf v1.36.11 // indirect
+	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )

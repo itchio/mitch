@@ -210,7 +210,9 @@ func (bf *BuildFile) Sign() *BuildFile {
 	zr, err := zip.NewReader(bytes.NewReader(archiveCDNFile.Contents), archiveCDNFile.Size)
 	must(err)
 
-	container, err := tlc.WalkZip(zr, tlc.WalkOpts{})
+	ctx := context.Background()
+
+	container, err := tlc.WalkZip(ctx, zr, tlc.WalkOpts{})
 	must(err)
 
 	pool := zippool.New(container, zr)
@@ -232,7 +234,6 @@ func (bf *BuildFile) Sign() *BuildFile {
 	err = sigWire.WriteMessage(container)
 	must(err)
 
-	ctx := context.Background()
 	consumer := &state.Consumer{}
 	err = pwr.ComputeSignatureToWriter(ctx, container, pool, consumer, func(hash wsync.BlockHash) error {
 		return sigWire.WriteMessage(&pwr.BlockHash{
@@ -270,7 +271,9 @@ func (bf *BuildFile) Diff(parentBuild *Build) *BuildFile {
 	sourceZr, err := zip.NewReader(bytes.NewReader(archiveCDNFile.Contents), archiveCDNFile.Size)
 	must(err)
 
-	sourceContainer, err := tlc.WalkZip(sourceZr, tlc.WalkOpts{})
+	ctx := context.Background()
+
+	sourceContainer, err := tlc.WalkZip(ctx, sourceZr, tlc.WalkOpts{})
 	must(err)
 
 	parentSig := parentBuild.GetFile("signature", "default")
@@ -286,8 +289,6 @@ func (bf *BuildFile) Diff(parentBuild *Build) *BuildFile {
 	sigReader := seeksource.FromBytes(parentSigCDNFile.Contents)
 	_, err = sigReader.Resume(nil)
 	must(err)
-
-	ctx := context.Background()
 
 	sigInfo, err := pwr.ReadSignature(ctx, sigReader)
 	must(err)
