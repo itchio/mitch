@@ -10,8 +10,8 @@ require (
 	github.com/itchio/headway v0.0.0-20251229214354-da882c8b5dd4
 	github.com/itchio/lake v0.0.0-20261122050844-c3a57f1b367d
 	github.com/itchio/randsource v0.0.0-20260216215536-1b48147d46e5
-	github.com/itchio/savior v0.0.0-20261014002740-9a7f4832f631
-	github.com/itchio/wharf v0.0.0-20261122054954-eb60b0097874
+	github.com/itchio/savior v0.0.0-20261209005940-c42114a0c2f4
+	github.com/itchio/wharf v0.0.0-20261209010016-9323c725fedc
 	github.com/stretchr/testify v1.11.1
 )
 
@@ -35,7 +35,7 @@ require (
 	github.com/go-stack/stack v1.8.1 // indirect
 	github.com/gogs/chardet v0.0.0-20211120154057-b7413eaefb8f // indirect
 	github.com/golang/protobuf v1.5.4 // indirect
-	github.com/itchio/httpkit v0.0.0-20261014203241-1452ce76013a // indirect
+	github.com/itchio/httpkit v0.0.0-20261209005224-740cf4079914 // indirect
 	github.com/itchio/kompress v0.0.0-20200301155538-5c2eecce9e51 // indirect
 	github.com/itchio/ox v0.0.0-20260212201121-1e6be0bfd382 // indirect
 	github.com/itchio/screw v0.0.0-20260221011136-e674b460b040 // indirect
