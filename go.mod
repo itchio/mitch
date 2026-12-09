@@ -11,7 +11,7 @@ require (
 	github.com/itchio/lake v0.0.0-20261122050844-c3a57f1b367d
 	github.com/itchio/randsource v0.0.0-20260216215536-1b48147d46e5
 	github.com/itchio/savior v0.0.0-20261209005940-c42114a0c2f4
-	github.com/itchio/wharf v0.0.0-20261209010016-9323c725fedc
+	github.com/itchio/wharf v0.0.0-20261209025248-89fb2b39fca5
 	github.com/stretchr/testify v1.11.1
 )
 
