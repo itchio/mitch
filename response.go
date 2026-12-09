@@ -8,6 +8,7 @@ import (
 	"net/url"
 	"os"
 	"strconv"
+	"strings"
 
 	"github.com/gorilla/mux"
 )
@@ -119,7 +120,8 @@ func (r *response) Var(name string) string {
 }
 
 func (r *response) CheckAPIKey() {
-	keyString := r.req.Header.Get("Authorization")
+	// like the real API, accept the key with or without a "Bearer " prefix
+	keyString := strings.TrimPrefix(r.req.Header.Get("Authorization"), "Bearer ")
 	if keyString == "" {
 		keyString = r.req.URL.Query().Get("api_key")
 	}

@@ -431,6 +431,13 @@ func (s *server) serve() {
 	routePrefix("/@cdn", func(r *response) {
 		r.RespondTo(RespondToMap{
 			"GET": func() {
+				// Storage never needs credentials. mitch redirects to its own
+				// host, where net/http alone would forward Authorization, so
+				// this checks that clients strip credentials on redirect.
+				if r.req.Header.Get("Authorization") != "" || r.req.URL.Query().Get("api_key") != "" {
+					Throw(400, "credentials sent to storage")
+				}
+
 				path := r.req.URL.Path
 				path = strings.TrimPrefix(path, "/@cdn")
 				f := r.store.CDNFiles[path]
